@@ -826,3 +826,68 @@ footer span {
     font-size: 25px;
   }
 }
+
+/* MOBILE NAVIGATION WITH VISIBLE LABELS */
+
+@media (max-width: 650px) {
+  .app {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-width: 0;
+    padding: 12px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    border-right: none;
+    border-bottom: 1px solid #24283a;
+  }
+
+  .brand {
+    width: 100%;
+    margin: 0 0 8px;
+    font-size: 18px;
+  }
+
+  .brand > div:last-child {
+    display: block;
+  }
+
+  .menu-label {
+    display: none;
+  }
+
+  .nav-item,
+  .nav-item:not(.active) {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: auto;
+    flex: 1 1 140px;
+    min-width: 0;
+    padding: 10px 8px;
+    margin: 0;
+    gap: 7px;
+    font-size: 11px;
+    white-space: normal;
+  }
+
+  .nav-item span {
+    font-size: 17px;
+    flex-shrink: 0;
+  }
+
+  .sidebar-bottom {
+    display: none;
+  }
+
+  .main {
+    width: 100%;
+    max-width: 100%;
+    padding: 16px;
+  }
+}
