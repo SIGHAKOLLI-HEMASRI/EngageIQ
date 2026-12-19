@@ -827,38 +827,58 @@ footer span {
   }
 }
 
-/* MOBILE NAVIGATION WITH VISIBLE LABELS */
+/* MOBILE SIDEBAR FIX */
 
 @media (max-width: 650px) {
   .app {
-    flex-direction: column;
+    display: flex;
+    flex-direction: row;
     width: 100%;
+    min-width: 0;
   }
 
   .sidebar {
-    width: 100%;
-    min-width: 0;
-    padding: 12px;
-    flex-direction: row;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 8px;
-    border-right: none;
-    border-bottom: 1px solid #24283a;
+    width: 135px;
+    min-width: 135px;
+    padding: 15px 8px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    border-right: 1px solid #24283a;
+    border-bottom: none;
+    gap: 0;
   }
 
   .brand {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
     width: 100%;
-    margin: 0 0 8px;
-    font-size: 18px;
+    margin: 0 0 30px;
+    font-size: 17px;
   }
 
   .brand > div:last-child {
     display: block;
+    font-size: 17px;
+  }
+
+  .brand small {
+    font-size: 7px;
+    letter-spacing: 0.5px;
+  }
+
+  .brand-icon {
+    width: 35px;
+    height: 35px;
+    font-size: 20px;
   }
 
   .menu-label {
-    display: none;
+    display: block;
+    font-size: 9px;
+    margin: 0 0 12px 5px;
   }
 
   .nav-item,
@@ -866,18 +886,18 @@ footer span {
     display: flex;
     align-items: center;
     justify-content: flex-start;
-    width: auto;
-    flex: 1 1 140px;
+    width: 100%;
     min-width: 0;
-    padding: 10px 8px;
-    margin: 0;
+    padding: 12px 6px;
+    margin-bottom: 6px;
     gap: 7px;
-    font-size: 11px;
+    font-size: 10px;
     white-space: normal;
+    text-align: left;
   }
 
   .nav-item span {
-    font-size: 17px;
+    font-size: 16px;
     flex-shrink: 0;
   }
 
@@ -886,8 +906,76 @@ footer span {
   }
 
   .main {
+    flex: 1;
+    min-width: 0;
+    width: auto;
+    max-width: none;
+    padding: 14px 10px;
+  }
+
+  .topbar {
+    gap: 5px;
+  }
+
+  .topbar h2 {
+    font-size: 18px;
+  }
+
+  .profile {
+    gap: 5px;
+  }
+
+  .profile > div:last-child {
+    display: none;
+  }
+
+  .welcome {
+    padding: 15px 10px;
+  }
+
+  .welcome h1 {
+    font-size: 19px;
+  }
+
+  .welcome p:not(.eyebrow) {
+    font-size: 11px;
+  }
+
+  .welcome-symbol {
+    display: none;
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .stat-card,
+  .panel {
+    min-width: 0;
+    padding: 12px;
+  }
+
+  .content-grid,
+  .lower-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tool-panel {
     width: 100%;
-    max-width: 100%;
-    padding: 16px;
+    padding: 15px 10px;
+  }
+
+  .tool-panel h1 {
+    font-size: 21px;
+  }
+
+  .chart {
+    min-width: 0;
+    gap: 5px;
+  }
+
+  footer {
+    font-size: 9px;
   }
 }
