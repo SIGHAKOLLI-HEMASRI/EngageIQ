@@ -76,8 +76,8 @@ app.post("/api/reflect", async (req, res) => {
   }
 });
 
-const PORT = 3001;
+const PORT = process.env.PORT || 3001;
 
-app.listen(PORT, () => {
-  console.log(`EngageIQ backend running at http://localhost:${PORT}`);
+app.listen(PORT, "0.0.0.0", () => {
+  console.log(`EngageIQ backend running on port ${PORT}`);
 });
