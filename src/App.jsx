@@ -82,7 +82,7 @@ function App() {
     setFeedbackStatus('')
 
     try {
-      const response = await fetch('http://localhost:3001/api/reflect', {
+      const response = await fetch('https://engageiq-backend-wqij.onrender.com/api/reflect', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json'
@@ -114,7 +114,7 @@ function App() {
     setFeedbackStatus('Saving your feedback...')
 
     try {
-      const response = await fetch('http://localhost:3001/api/retain', {
+      const response = await fetch('https://engageiq-backend-wqij.onrender.com/api/retain', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json'
@@ -143,7 +143,7 @@ function App() {
     setAudienceInsight('Analyzing audience memories...')
 
     try {
-      const response = await fetch('http://localhost:3001/api/reflect', {
+      const response = await fetch('https://engageiq-backend-wqij.onrender.com/api/reflect', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json'
